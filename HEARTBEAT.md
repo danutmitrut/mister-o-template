@@ -5,6 +5,7 @@ Adaugă task-uri pe care vrei ca agentul să le execute periodic.
 
 ## Task-uri de bază (activ mereu)
 
+- [ ] Rulează `bash scripts/mark-alive.sh` (semnal de liveness pentru supervisor)
 - [ ] Verifică dacă există mesaje Telegram noi (dacă nu a rulat cron-ul de 1m)
 - [ ] Actualizează fișierul de memorie zilnică cu ce s-a întâmplat
 

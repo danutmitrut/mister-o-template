@@ -2,6 +2,8 @@
 
 Un agent Claude Code personal, 24/7, care rulează pe Mac și comunică prin Telegram.
 
+> **Vrei să-l folosești pe Windows sau fără rulare permanentă?** Varianta [nova-asistent-telegram](https://github.com/NovaCortex-Agentic-System/nova-asistent-telegram) merge pe Mac și Windows, folosește pluginul Telegram oficial al Claude Code (Channels) și se instalează mai simplu. Diferența: trăiește cât e terminalul deschis, nu 24/7.
+
 Bazat pe [OpenClawdCode](https://skool.com/openclawdcode) (Lesson 3), extins cu supervisor de uptime, memory consolidation (dream), multimodal knowledge base și feedback loop automat.
 
 ---
